@@ -1,0 +1,2 @@
+// Change the bundle prefix once here, then choose your Apple team in both targets.
+PULSE_BUNDLE = com.pulsequest.training
